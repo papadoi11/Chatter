@@ -1,0 +1,54 @@
+[
+  {
+    "audio_file": "/home/ioannis/Projcets/Chatter/recordings/recording_20260817_012147.wav",
+    "language": "nn",
+    "model": "base",
+    "created": "2026-08-17T01:23:02.606895",
+    "segments": [
+      {
+        "end": 2.02,
+        "file": "/home/ioannis/Projcets/Chatter/recordings/recording_20260817_012147.wav",
+        "language": "nn",
+        "start": 0.02,
+        "text": "this is any recording."
+      },
+      {
+        "end": 4.02,
+        "file": "/home/ioannis/Projcets/Chatter/recordings/recording_20260817_012147.wav",
+        "language": "nn",
+        "start": 2.02,
+        "text": "to check how it will appear."
+      }
+    ]
+  },
+  {
+    "audio_file": "/home/ioannis/Projcets/Chatter/recordings/recording_20260817_012147.wav",
+    "language": "nn",
+    "model": "base",
+    "created": "2026-08-17T01:22:05.749795",
+    "segments": [
+      {
+        "end": 4.02,
+        "file": "/home/ioannis/Projcets/Chatter/recordings/recording_20260817_012147.wav",
+        "language": "nn",
+        "start": 0.02,
+        "text": "Esta es una recourcación para ver cómo es la pierna."
+      }
+    ]
+  },
+  {
+    "audio_file": "/home/ioannis/Projcets/Chatter/recordings/recording_20260817_011659.wav",
+    "language": "nn",
+    "model": "base",
+    "created": "2026-08-17T01:20:55.571179",
+    "segments": [
+      {
+        "end": 2.18,
+        "file": "/home/ioannis/Projcets/Chatter/recordings/recording_20260817_011659.wav",
+        "language": "nn",
+        "start": 0.18,
+        "text": "This is a test recording."
+      }
+    ]
+  }
+]
